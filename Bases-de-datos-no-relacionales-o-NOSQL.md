@@ -1,5 +1,3 @@
-# Bases de datos no relacionales o NOSQL
-
 ## Tipos de bases de datos no relacionales
 
 - Clave-valor
