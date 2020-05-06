@@ -192,6 +192,6 @@ WHERE atributo1 = (
 
 # Join (unir tablas)
 
-![img/Untitled.png](img/Untitled.png)
+![](https://github.com/Kzarama/test/blob/master/img/Untitled.png)
 
-![img/Untitled%201.png](img/Untitled%201.png)
+![](https://github.com/Kzarama/test/blob/master/img/Untitled%201.png)
